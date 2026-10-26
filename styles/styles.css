@@ -109,8 +109,15 @@ a:hover {
     color: #99b6ff;
 }
 
+ul { }
+
 li {
     letter-spacing: 0.04em;
+}
+
+/* Sub-lists get indented */
+li li {
+    margin-left: 3%;
 }
 
 /* ============== Landing page ============== */
@@ -161,6 +168,8 @@ nav a:hover {
 #paragraph {
     width: 60%;
     letter-spacing: 10.01px;
+    padding: 2em;
+    padding-right: 4em;
 }
 
 #welcome-wrapper {
