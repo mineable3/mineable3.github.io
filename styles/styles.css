@@ -120,6 +120,12 @@ li li {
     margin-left: 3%;
 }
 
+summary {
+    background: #e1e1e1;
+    padding: 4px;
+    border-radius: 4px;
+}
+
 /* ============== Landing page ============== */
 
 #border {
